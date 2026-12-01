@@ -1,6 +1,19 @@
 # CHANGELOG
 
 
+## v1.2.0 (2026-12-01)
+
+### Features
+
+- **directory**: Add method to setup default envs
+  ([`b136ddc`](https://github.com/anaticulae/configos/commit/b136ddcc4c53f52441afb0a46c7382e7bb6defde))
+
+### Refactoring
+
+- **server**: Replace with utilo code
+  ([`9e8e098`](https://github.com/anaticulae/configos/commit/9e8e09809a6e54d41caa7958c412f7ce96dddd13))
+
+
 ## v1.1.0 (2026-11-26)
 
 ### Chores
