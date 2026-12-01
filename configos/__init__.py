@@ -26,6 +26,7 @@ from configos.debugs import debug_set
 from configos.debugs import debug_unset
 # directory
 from configos.directory import check_startup
+from configos.directory import ensure_defaults
 from configos.directory import environment
 from configos.directory import export
 from configos.directory import makedirs
