@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.2.1 (2026-12-01)
+
+### Code Style
+
+- **imports**: Organize imports
+  ([`ac9ac12`](https://github.com/anaticulae/configos/commit/ac9ac121541e9c338d0ecab421b3b5d5249f70b4))
+
+
 ## v1.2.0 (2026-12-01)
 
 ### Features
