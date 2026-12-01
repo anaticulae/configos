@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.2.2 (2026-12-01)
+
+### Bug Fixes
+
+- **dir**: Ensure to use home path as default dir
+  ([`a2abcc3`](https://github.com/anaticulae/configos/commit/a2abcc34067a3fe73513a5e2aaebe5fbf3c6bf54))
+
+
 ## v1.2.1 (2026-12-01)
 
 ### Code Style
