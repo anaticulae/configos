@@ -50,5 +50,4 @@ def package_address():
 
 
 def handle_error(msg: KeyError):
-    utilo.error('Missing global var: %s' % msg)
-    sys.exit(utilo.FAILURE)
+    utilo.exitx(f'Missing global var: {msg}')
