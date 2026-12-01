@@ -137,6 +137,7 @@ def ensure_defaults():
     >>> ensure_defaults()
     """
     home = utilo.join('~', '.configos')
+    home = os.path.expanduser(home)
     for key, path in (
         (TODO, 'todo'),
         (READY, 'done'),
