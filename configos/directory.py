@@ -130,3 +130,21 @@ def check_startup():
     share(check=True)
     tmp(check=True)
     todo(check=True)
+
+
+def ensure_defaults():
+    """\
+    >>> ensure_defaults()
+    """
+    home = utilo.join('~', '.configos')
+    for key, path in (
+        (TODO, 'todo'),
+        (READY, 'done'),
+        (COMMON, 'shared'),
+        (TMP, 'tmp'),
+    ):
+        try:
+            _ = os.environ[key]
+        except KeyError:
+            os.environ[key] = utilo.join(home, path)
+            utilo.debug(f'set missing: {key} {os.environ[key]}')
